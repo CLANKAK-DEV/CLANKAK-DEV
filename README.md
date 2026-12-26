@@ -1,9 +1,9 @@
 <!-- ===== HERO BANNER ===== -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CLANKAK-DEV/CLANKAK-DEV/main/dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CLANKAK-DEV/CLANKAK-DEV/main/light.svg?v=2">
-  <img alt="CLANKAK" src="https://raw.githubusercontent.com/CLANKAK-DEV/CLANKAK-DEV/main/light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CLANKAK-DEV/CLANKAK-DEV/main/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CLANKAK-DEV/CLANKAK-DEV/main/hero-light.svg">
+  <img alt="CLANKAK" src="https://raw.githubusercontent.com/CLANKAK-DEV/CLANKAK-DEV/main/hero-light.svg" width="100%">
 </picture>
 
 <br/>
