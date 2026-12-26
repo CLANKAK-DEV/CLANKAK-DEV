@@ -7,21 +7,22 @@
 
 <br/>
 
-Software engineer from Morocco. I build mobile & web apps with **Kotlin**, **Flutter**, and **React**.<br/>
-Focused on clean architecture, great UX, and shipping to the [Play Store](https://play.google.com/store/apps/dev?id=7405588784547757509).
+Software engineer. I build mobile & web apps with **Kotlin**, **Flutter**, and **React**.<br/>
+Focused on clean architecture, great UX, and shipping to production.
 
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/-clankak.site-000?style=flat-square&logo=safari&logoColor=white)](https://www.clankak.site/)
 [![LinkedIn](https://img.shields.io/badge/-clankak-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clankak)
-[![Play Store](https://img.shields.io/badge/-Clankak_Apps-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=7405588784547757509)
+[![Play Store](https://img.shields.io/badge/-Play_Store-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=7405588784547757509)
+[![App Store](https://img.shields.io/badge/-App_Store-000?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/cy/developer/lahoucine-chouker/id6823695032)
 [![X](https://img.shields.io/badge/-@Clankak-000?style=flat-square&logo=x&logoColor=white)](https://x.com/Clankak)
 
 </div>
 
 ---
 
-### 🛠 Tech Stack
+### Tech Stack
 
 **Languages**
 
@@ -67,46 +68,7 @@ Focused on clean architecture, great UX, and shipping to the [Play Store](https:
 
 ---
 
-### 📂 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[AdhanApp](https://github.com/CLANKAK-DEV/AdhanApp)**  
-Prayer times with notifications & Qibla direction  
-`Kotlin` `Android` `Room`
-
-</td>
-<td width="50%" valign="top">
-
-**[MusicApp](https://github.com/CLANKAK-DEV/MusicApp)**  
-Music player with Material Design UI  
-`Kotlin` `Media3`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[gestion-etudiants](https://github.com/CLANKAK-DEV/gestion-etudiants)**  
-Student management system with CRUD & dashboard  
-`TypeScript` `Angular`
-
-</td>
-<td width="50%" valign="top">
-
-**[arcsafe](https://github.com/CLANKAK-DEV/arcsafe)**  
-Security-focused utility  
-`TypeScript`
-
-</td>
-</tr>
-</table>
-
----
-
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
 
